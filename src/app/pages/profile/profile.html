@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Delivery Partner Setup</title>
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Google Material Symbols -->
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet" />
+</head>
+
+<body class="bg-background-light dark:bg-background-dark font-display text-text-light dark:text-text-dark">
+  <div class="relative flex min-h-screen w-full flex-col">
+    <!-- TopNavBar -->
+    <header
+      class="sticky top-0 z-10 w-full bg-card-light/80 dark:bg-card-dark/80 backdrop-blur-sm border-b border-border-light dark:border-border-dark">
+      <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex h-16 items-center justify-between">
+          <div class="flex items-center gap-4">
+            <span class="material-symbols-outlined text-primary text-3xl">local_shipping</span>
+            <h2 class="text-xl font-bold tracking-tight">DeliveryApp</h2>
+          </div>
+          <div class="flex items-center gap-6">
+            <a class="text-sm font-medium hover:text-primary" href="#">Dashboard</a>
+            <a class="text-sm font-medium hover:text-primary" href="#">Earnings</a>
+            <a class="text-sm font-medium hover:text-primary" href="#">Support</a>
+            <div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-10"
+              style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBcPEZHwVK2C2zx52zZVo-SMH3kwoepKGKj-4SU04hpTLWdwUvaf2Gywh1A9Uz0e9-D30j3IHM_wHNADqIz0vg3PC_IONHhRKeguls9XBG8fBfVimvPkLc-1_sMmtYziqnpp843ZUmEK75U0NPuAo5GKkSasOJf5Cen5KUNnMvDoGxSnBi6X557tpwqsfhKZuIIjXZfvcEWaYH-bQ8ECq8LaHkJVDQ3a1lD_d6TLo7LS6Zcyf6HHgfuVlcW5nejqnhcmD7kgK_hfaub');">
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-grow">
+      <div class="container mx-auto max-w-4xl px-4 py-8 sm:px-6 lg:py-12">
+        <div class="flex flex-col gap-8">
+          <!-- PageHeading -->
+          <div class="flex flex-col gap-2 text-center">
+            <p class="text-4xl font-black tracking-tighter">Just a Few More Steps!</p>
+            <p class="text-lg text-text-secondary-light dark:text-text-secondary-dark">
+              Complete your profile to get on the road and start earning.
+            </p>
+          </div>
+
+          <!-- ProgressBar -->
+          <div class="flex flex-col gap-2 px-1">
+            <div class="flex justify-between items-center">
+              <p class="text-sm font-medium">Profile Completion</p>
+              <p class="text-sm font-bold text-primary">25%</p>
+            </div>
+            <div class="w-full rounded-full bg-border-light dark:bg-border-dark h-2.5">
+              <div class="bg-primary h-2.5 rounded-full" style="width: 25%"></div>
+            </div>
+          </div>
+
+          <!-- Profile Section -->
+          <div
+            class="bg-card-light dark:bg-card-dark rounded-xl shadow-sm border border-border-light dark:border-border-dark overflow-hidden p-6">
+            <div class="flex items-center gap-4">
+              <span class="material-symbols-outlined text-green-500">check_circle</span>
+              <h3 class="text-xl font-bold">1. Your Profile</h3>
+            </div>
+            <div class="mt-6 grid grid-cols-1 gap-6 md:grid-cols-3">
+              <div class="flex flex-col items-center gap-4 text-center">
+                <div class="relative size-32">
+                  <div class="size-full rounded-full bg-cover bg-center"
+                    style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBon0K3EIflXE7-fJh2E8KELABTpd3aHMCIEZFf0Z3ejoS6S9kwaDJrWTPl5SX--YdlqvFAhHuuAsvw57WpDgwd8j9yyoKjOz_cohTjbZxLdZrDwuhSu5SYrTxKN02Ooa_1p1oHpD8-hWJ7vQU-WcyOPzgIDcJASFj-qHwrexF5X8QkVJqdn0F2M9YaKtepvsjiOcr3iHJngqGRXNm_oEIHCU4k1zVE5BPwQMZ_08GhZDcdclVvHnH2p6BceHK-X_7231cRtHn_bMBa');">
+                  </div>
+                  <button
+                    class="absolute bottom-0 right-0 flex h-9 w-9 cursor-pointer items-center justify-center rounded-full bg-primary text-white hover:bg-primary/90">
+                    <span class="material-symbols-outlined text-lg">edit</span>
+                  </button>
+                </div>
+                <button
+                  class="flex w-full cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-primary text-white text-sm font-medium hover:bg-primary/90">
+                  <span class="truncate">Upload Photo</span>
+                </button>
+                <p class="text-xs text-text-secondary-light dark:text-text-secondary-dark">
+                  A clear, friendly photo helps customers recognize you.
+                </p>
+              </div>
+              <div class="md:col-span-2 grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <label class="flex flex-col sm:col-span-2">
+                  <p class="text-sm font-medium pb-2">Full Name</p>
+                  <input
+                    class="form-input w-full rounded-lg border border-border-light dark:border-border-dark bg-background-light dark:bg-background-dark h-12 px-4"
+                    value="Alex Ryder">
+                </label>
+                <label class="flex flex-col">
+                  <p class="text-sm font-medium pb-2">Phone Number</p>
+                  <input
+                    class="form-input w-full rounded-lg border border-border-light dark:border-border-dark bg-background-light dark:bg-background-dark h-12 px-4"
+                    value="+1 (555) 123-4567">
+                </label>
+              </div>
+            </div>
+          </div>
+
+          <!-- Availability -->
+          <div
+            class="bg-card-light dark:bg-card-dark rounded-xl shadow-sm border border-border-light dark:border-border-dark p-6">
+            <div class="flex items-center gap-4">
+              <span class="material-symbols-outlined text-text-secondary-light dark:text-text-secondary-dark">radio_button_unchecked</span>
+              <h3 class="text-xl font-bold">2. Set Your Availability</h3>
+            </div>
+            <div class="mt-6 flex flex-col gap-4">
+              <div class="grid grid-cols-3 sm:grid-cols-4 md:grid-cols-7 gap-2">
+                <button class="rounded-full border border-primary bg-primary/20 py-2 text-sm font-semibold text-primary">Mon</button>
+                <button class="rounded-full border border-border-light dark:border-border-dark py-2 text-sm font-medium text-text-secondary-light">Tue</button>
+                <button class="rounded-full border border-border-light dark:border-border-dark py-2 text-sm font-medium text-text-secondary-light">Wed</button>
+                <button class="rounded-full border border-primary bg-primary/20 py-2 text-sm font-semibold text-primary">Thu</button>
+                <button class="rounded-full border border-border-light dark:border-border-dark py-2 text-sm font-medium text-text-secondary-light">Fri</button>
+                <button class="rounded-full border border-border-light dark:border-border-dark py-2 text-sm font-medium text-text-secondary-light">Sat</button>
+                <button class="rounded-full border border-border-light dark:border-border-dark py-2 text-sm font-medium text-text-secondary-light">Sun</button>
+              </div>
+              <div class="flex flex-col sm:flex-row items-center gap-4 p-4 rounded-lg bg-background-light dark:bg-background-dark">
+                <p class="font-semibold w-full sm:w-auto">Monday:</p>
+                <div class="flex flex-1 w-full items-center gap-2">
+                  <input type="time" value="09:00" class="form-input flex-1 rounded-lg border border-border-light dark:border-border-dark">
+                  <span>-</span>
+                  <input type="time" value="17:00" class="form-input flex-1 rounded-lg border border-border-light dark:border-border-dark">
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Delivery Zones -->
+          <div
+            class="bg-card-light dark:bg-card-dark rounded-xl shadow-sm border border-border-light dark:border-border-dark p-6">
+            <div class="flex items-center gap-4">
+              <span class="material-symbols-outlined text-text-secondary-light dark:text-text-secondary-dark">radio_button_unchecked</span>
+              <h3 class="text-xl font-bold">3. Choose Your Delivery Zones</h3>
+            </div>
+            <div class="mt-6 grid grid-cols-1 md:grid-cols-3 gap-6">
+              <div class="h-80 md:col-span-2 rounded-lg overflow-hidden">
+                <img alt="Map showing delivery zones" class="h-full w-full object-cover rounded-lg"
+                  src="https://lh3.googleusercontent.com/aida-public/AB6AXuCgZLayIkx4LaRtrpVSyIDMvFNWoFyIj8MjgETE3zgnugCXlEoCuW3wE0lNvNCUFSw4NRCBCYcGbwuZHxh2a7tJwT2nTySE-FwJ0DRcNo5fmn_q5m4yW6nH9hkzQEqoEkJYqIqLM5qHCrGUjPmImz6XVUlvPUX_qpOT09vgFQqbC2ieqYycBr4gXUJMcAqg0XuYzbCOHkc0ygxLwSOFZcISh9DV7I6rdZ3AQAEUcMhUr1sIFeTgU5LipQolpUbx6pbUKb53bGnAaC7I">
+              </div>
+              <div class="flex flex-col gap-3">
+                <p class="font-medium">Select your preferred zones:</p>
+                <div class="flex flex-col gap-2 max-h-72 overflow-y-auto pr-2">
+                  <label class="flex items-center gap-3"><input type="checkbox" checked class="h-5 w-5 text-primary"> Downtown Core</label>
+                  <label class="flex items-center gap-3"><input type="checkbox" checked class="h-5 w-5 text-primary"> Northside</label>
+                  <label class="flex items-center gap-3"><input type="checkbox" checked class="h-5 w-5 text-primary"> River Valley</label>
+                  <label class="flex items-center gap-3"><input type="checkbox" class="h-5 w-5 text-primary"> West End</label>
+                  <label class="flex items-center gap-3"><input type="checkbox" class="h-5 w-5 text-primary"> South Heights</label>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Payouts -->
+          <div
+            class="bg-card-light dark:bg-card-dark rounded-xl shadow-sm border border-border-light dark:border-border-dark p-6">
+            <div class="flex items-center gap-4">
+              <span class="material-symbols-outlined text-text-secondary-light dark:text-text-secondary-dark">radio_button_unchecked</span>
+              <h3 class="text-xl font-bold">4. Set Up Payouts</h3>
+            </div>
+            <div class="mt-4 flex items-center gap-2 text-sm text-text-secondary-light">
+              <span class="material-symbols-outlined text-base">lock</span>
+              <span>Your financial information is securely processed and never stored on our servers.</span>
+            </div>
+            <div class="mt-4 grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <label class="flex flex-col sm:col-span-2">
+                <p class="text-sm font-medium pb-2">Account Holder Name</p>
+                <input class="form-input w-full rounded-lg border border-border-light dark:border-border-dark h-12 px-4"
+                  placeholder="Alex Ryder">
+              </label>
+              <label class="flex flex-col">
+                <p class="text-sm font-medium pb-2">Routing Number</p>
+                <input class="form-input w-full rounded-lg border border-border-light dark:border-border-dark h-12 px-4"
+                  placeholder="123456789">
+              </label>
+              <label class="flex flex-col">
+                <p class="text-sm font-medium pb-2">Account Number</p>
+                <input class="form-input w-full rounded-lg border border-border-light dark:border-border-dark h-12 px-4"
+                  placeholder="9876543210">
+              </label>
+            </div>
+            <div class="mt-6 text-center">
+              <button
+                class="w-full bg-blue-600 hover:bg-blue-700 text-white text-sm font-medium py-3 rounded-lg transition">
+                Link with Plaid
+              </button>
+            </div>
+          </div>
+
+          <!-- Getting Started Guide -->
+          <div class="bg-card-light dark:bg-card-dark rounded-xl shadow-sm border border-border-light dark:border-border-dark p-6">
+            <details class="group">
+              <summary class="flex items-center justify-between cursor-pointer list-none">
+                <div class="flex items-center gap-4">
+                  <span class="material-symbols-outlined text-accent">info</span>
+                  <h3 class="text-xl font-bold">Getting Started Guide</h3>
+                </div>
+                <span
+                  class="material-symbols-outlined transition-transform duration-300 group-open:rotate-180">expand_more</span>
+              </summary>
+              <div class="mt-6 border-t border-border-light dark:border-border-dark pt-6 space-y-4">
+                <div>
+                  <h4 class="font-semibold">How Deliveries Work:</h4>
+                  <p>1. <strong>Accept:</strong> Get notified about new orders. <br>2. <strong>Pick Up:</strong> Confirm
+                    items. <br>3. <strong>Deliver:</strong> Follow the map to the customer.</p>
+                </div>
+                <div>
+                  <h4 class="font-semibold">Tips for Success:</h4>
+                  <ul class="list-disc list-inside space-y-1">
+                    <li>Always double-check order details.</li>
+                    <li>Communicate with customers if delayed.</li>
+                    <li>Keep your delivery bag clean.</li>
+                  </ul>
+                </div>
+                <a class="text-primary font-medium hover:underline" href="#">Visit our Support Center</a>
+              </div>
+            </details>
+          </div>
+
+          <!-- CTA -->
+          <div>
+            <button
+              class="flex w-full cursor-pointer items-center justify-center overflow-hidden rounded-lg h-14 px-6 bg-primary text-white text-lg font-bold disabled:bg-gray-300"
+              disabled>
+              <span>Complete Profile & Start Delivering</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

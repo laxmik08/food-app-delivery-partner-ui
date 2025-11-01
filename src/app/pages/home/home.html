@@ -1,0 +1,147 @@
+<body class="bg-background-light dark:bg-background-dark font-display">
+    <div class="relative flex min-h-screen w-full flex-col">
+        <header
+            class="sticky top-0 z-10 border-b border-border-light dark:border-border-dark bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-sm">
+            <div class="container mx-auto px-4">
+                <div class="flex h-16 items-center justify-between whitespace-nowrap">
+                    <div class="flex items-center gap-3 text-text-light dark:text-text-dark">
+                        <span class="material-symbols-outlined text-primary text-3xl">
+
+                        </span>
+                        <h2 class="text-xl font-bold">DeliveryApp</h2>
+                    </div>
+                    <button
+                        class="flex min-w-[84px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-5 bg-primary text-white text-sm font-bold leading-normal tracking-wide">
+                        <span class="truncate">Log In</span>
+                    </button>
+                </div>
+            </div>
+        </header>
+        <main class="flex flex-1 justify-center py-10 md:py-16">
+            <div class="w-full max-w-4xl px-4">
+                <div class="grid grid-cols-1 gap-12 lg:grid-cols-3">
+                    <!-- Form Section -->
+                    <div class="lg:col-span-2">
+                        <div class="mb-8">
+                            <p
+                                class="text-text-light dark:text-text-dark text-3xl md:text-4xl font-black leading-tight tracking-tight">
+                                Become a Delivery Partner</p>
+                            <p
+                                class="text-subtle-light dark:text-subtle-dark text-base font-normal leading-normal mt-2">
+                                Earn flexibly, on your own terms. Complete the steps below to start driving.</p>
+                        </div>
+                        <div class="mb-8">
+                            <div class="flex items-center justify-between gap-4 mb-2">
+                                <p class="text-text-light dark:text-text-dark text-sm font-medium leading-normal">Step 1
+                                    of 4: Personal Details</p>
+                                <p class="text-subtle-light dark:text-subtle-dark text-sm font-medium">25% Complete</p>
+                            </div>
+                            <div class="h-2 w-full rounded-full bg-border-light dark:bg-border-dark">
+                                <div class="h-2 rounded-full bg-primary" style="width: 25%;"></div>
+                            </div>
+                        </div>
+                        <div class="space-y-6">
+                            <h3 class="text-lg font-bold text-text-light dark:text-text-dark">Your Information</h3>
+                            <div class="grid grid-cols-1 gap-4 sm:grid-cols-2">
+                                <label class="flex flex-col">
+                                    <p
+                                        class="text-text-light dark:text-text-dark text-sm font-medium leading-normal pb-2">
+                                        First Name</p>
+                                    <input
+                                        class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-lg text-text-light dark:text-text-dark focus:outline-0 focus:ring-2 focus:ring-primary/50 border border-border-light dark:border-border-dark bg-surface-light dark:bg-surface-dark h-12 placeholder:text-subtle-light dark:placeholder:text-subtle-dark p-3 text-base font-normal leading-normal"
+                                        placeholder="Enter your first name" value="">
+                                </label>
+                                <label class="flex flex-col">
+                                    <p
+                                        class="text-text-light dark:text-text-dark text-sm font-medium leading-normal pb-2">
+                                        Last Name</p>
+                                    <input
+                                        class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-lg text-text-light dark:text-text-dark focus:outline-0 focus:ring-2 focus:ring-primary/50 border border-border-light dark:border-border-dark bg-surface-light dark:bg-surface-dark h-12 placeholder:text-subtle-light dark:placeholder:text-subtle-dark p-3 text-base font-normal leading-normal"
+                                        placeholder="Enter your last name" value="">
+                                </label>
+                            </div>
+                            <div class="grid grid-cols-1 gap-4 sm:grid-cols-2">
+                                <label class="flex flex-col">
+                                    <p
+                                        class="text-text-light dark:text-text-dark text-sm font-medium leading-normal pb-2">
+                                        Email Address</p>
+                                    <input
+                                        class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-lg text-text-light dark:text-text-dark focus:outline-0 focus:ring-2 focus:ring-primary/50 border border-border-light dark:border-border-dark bg-surface-light dark:bg-surface-dark h-12 placeholder:text-subtle-light dark:placeholder:text-subtle-dark p-3 text-base font-normal leading-normal"
+                                        placeholder="you@example.com" type="email" value="">
+                                </label>
+                                <label class="flex flex-col">
+                                    <p
+                                        class="text-text-light dark:text-text-dark text-sm font-medium leading-normal pb-2">
+                                        Phone Number</p>
+                                    <input
+                                        class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-lg text-text-light dark:text-text-dark focus:outline-0 focus:ring-2 focus:ring-primary/50 border border-border-light dark:border-border-dark bg-surface-light dark:bg-surface-dark h-12 placeholder:text-subtle-light dark:placeholder:text-subtle-dark p-3 text-base font-normal leading-normal"
+                                        placeholder="+1 (555) 000-0000" type="tel" value="">
+                                </label>
+                            </div>
+                            <label class="flex flex-col">
+                                <p class="text-text-light dark:text-text-dark text-sm font-medium leading-normal pb-2">
+                                    City / Region</p>
+                                <input
+                                    class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-lg text-text-light dark:text-text-dark focus:outline-0 focus:ring-2 focus:ring-primary/50 border border-border-light dark:border-border-dark bg-surface-light dark:bg-surface-dark h-12 placeholder:text-subtle-light dark:placeholder:text-subtle-dark p-3 text-base font-normal leading-normal"
+                                    placeholder="e.g., San Francisco" value="">
+                            </label>
+                            <div class="flex justify-end pt-4">
+                                <button
+                                    class="flex min-w-[120px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-12 px-6 bg-primary text-white text-base font-bold leading-normal tracking-wide shadow-sm hover:opacity-90 transition-opacity">
+                                    <span class="truncate">Next Step</span>
+                                    <span class="material-symbols-outlined ml-2"></span>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Sidebar Section -->
+                    <div class="lg:col-span-1">
+                        <div
+                            class="sticky top-24 rounded-xl border border-border-light dark:border-border-dark bg-surface-light dark:bg-surface-dark p-6">
+                            <h3 class="text-lg font-bold text-text-light dark:text-text-dark mb-4">Why Drive With Us?
+                            </h3>
+                            <ul class="space-y-4">
+                                <li class="flex items-start gap-4">
+                                    <div
+                                        class="flex h-10 w-10 flex-shrink-0 items-center justify-center rounded-full bg-primary/10 text-primary">
+                                        <span class="material-symbols-outlined"></span>
+                                    </div>
+                                    <div>
+                                        <p class="font-semibold text-text-light dark:text-text-dark">Flexible Schedule
+                                        </p>
+                                        <p class="text-sm text-subtle-light dark:text-subtle-dark">Work when you want,
+                                            for as long as you want.</p>
+                                    </div>
+                                </li>
+                                <li class="flex items-start gap-4">
+                                    <div
+                                        class="flex h-10 w-10 flex-shrink-0 items-center justify-center rounded-full bg-primary/10 text-primary">
+                                        <span class="material-symbols-outlined"></span>
+                                    </div>
+                                    <div>
+                                        <p class="font-semibold text-text-light dark:text-text-dark">Competitive
+                                            Earnings</p>
+                                        <p class="text-sm text-subtle-light dark:text-subtle-dark">Earn great money with
+                                            transparent pay and instant cashouts.</p>
+                                    </div>
+                                </li>
+                                <li class="flex items-start gap-4">
+                                    <div
+                                        class="flex h-10 w-10 flex-shrink-0 items-center justify-center rounded-full bg-primary/10 text-primary">
+                                        <span class="material-symbols-outlined"></span>
+                                    </div>
+                                    <div>
+                                        <p class="font-semibold text-text-light dark:text-text-dark">Be Your Own Boss
+                                        </p>
+                                        <p class="text-sm text-subtle-light dark:text-subtle-dark">Take control of your
+                                            work life and enjoy the freedom of the road.</p>
+                                    </div>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+</body>
